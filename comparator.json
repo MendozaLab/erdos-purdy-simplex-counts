@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos1086.erdos_1086.variants.erdos_purdy_six",
+    "Erdos1086.erdos_1086.variants.tetrahedra_eight"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

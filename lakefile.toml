@@ -1,0 +1,19 @@
+name = "summit_review"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "7b5414df54cc1c50f2bf143e9c3370e1daec1320"
+
+[[lean_lib]]
+name = "SummitProofs"
+leanOptions = { warningAsError = true }
+roots = ["ArcClosure", "ArcCritical", "ArcFace", "ArcFive", "ArcRigidity", "ArcSphere", "ComponentGeometry", "ComponentGeometryAxes", "ComponentIsolation", "ComponentMilnor", "CoverCount", "CoverFiber", "CoverMerge", "CoverPerm", "CoverSupport", "CoverWeights", "DenseCritical", "DenseExtraction", "DenseFinish", "DensePatterns", "DenseSampling", "EllipseCircles", "EndpointClosure", "EndpointCount", "EndpointEquations", "EndpointIsolation", "EndpointReduction", "LhotseBase", "LhotseClosure", "LhotseCover", "LhotseCoverMass", "LhotseDense", "LhotseDenseSampling", "LhotseGeometry", "LhotseGeometryPair", "LhotseGram", "LhotseLower", "LhotseSharp", "LowerEight", "MovingEdge", "PowerBase", "PowerBounds", "PowerFinite", "PowerPartition", "PowerPartitionRank", "PowerPartitionThree", "PowerPattern", "PowerRate", "PowerScarce", "PowerSlices", "ThirdPeakProof", "ThirdPeakSharp", "ThirdPeakUpper", "ThreePeaks", "VolumeVariant"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+leanOptions = { warningAsError = true }

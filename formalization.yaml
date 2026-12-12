@@ -1,0 +1,41 @@
+version: v0.4
+project:
+  name: "Equal-area triangles in six dimensions and equal-volume tetrahedra in eight"
+  description: >-
+    For n distinct points, maximize the number of unordered triangles of one
+    common positive area in Euclidean six-space, or unordered tetrahedra of one
+    common positive intrinsic volume in Euclidean eight-space. The maxima are
+    asymptotic to n³/27 and n⁴/256 respectively. These are the k = 2 and k = 3
+    cases of the first conjectural display on page 248 of Erdős and Purdy
+    (1971). Neither the planar problem nor the general conjecture is settled
+    by these statements. Priority is unknown.
+  authors: ["Kenneth A. Mendoza"]
+  responsible_maintainers: ["Kenneth A. Mendoza"]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO, math.MG]
+sources:
+  - title: "The two leading terms for common triangle area and tetrahedron volume in dimensions six and eight"
+    type: original-proof
+    relationship: other
+    note: "First presentation by this project. No assertion of historical priority."
+  - title: Some extremal problems in geometry
+    authors: ["Paul Erdős", "George Purdy"]
+    type: paper
+    relationship: background
+    location: "1971, pp. 247–248, first conjectural display on p. 248"
+    note: "https://users.renyi.hu/~p_erdos/1971-20.pdf#page=3"
+  - title: "Formal Conjectures, Erdős problem 1086"
+    type: other
+    relationship: background
+    note: "Adapted area definitions, not a source of the two proofs. See README."
+automation:
+  methods:
+    - method: agent
+      tool_setup: "Perplexity research system contributed the six-dimensional closure argument and proof outline."
+    - method: agent
+      tool_setup: "Claude and formalization agents assisted with dimension arguments, drafting, checks and Lean development."
+    - method: agent
+      tool_setup: "OpenAI Codex assisted with proof development, review, Lean packaging and comparison."
+review:
+  status: agent-reviewed
