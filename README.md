@@ -16,14 +16,21 @@ copies. The conclusions concern the leading terms as n tends to infinity.
 
 For the lower bounds use balanced sets on three or four circles in mutually
 orthogonal coordinate planes, as in Oppenheim's observation on Lenz's
-construction. The upper bounds must control arbitrary finite point sets.
-See LhotseSharp and ThirdPeakSharp for the coefficient arguments and Solution
-for the translation to the two maxima. The eight-dimensional statement
-does not require an ellipse cover. No exact finite maximum is claimed.
+construction. Both upper bounds apply to arbitrary finite point sets.
+
+In eight dimensions the proof extracts a dense pattern from a hypothetical
+counterexample. It resamples that pattern on a finite union of ellipses and
+applies the equal-volume bound for the resulting sample to obtain a
+contradiction. The proof constructs the ellipse cover for this auxiliary
+sample. It imposes no ellipse-cover hypothesis on the original points.
+
+See ThirdPeakUpper and ThirdPeakProof for the resampling argument,
+LhotseSharp and ThirdPeakSharp for the leading coefficients, and Solution
+for the translation to the two maxima. No exact finite maximum is claimed.
 
 The target is the first conjectural display on printed page 248 of
 [Erdős and Purdy (1971)](https://users.renyi.hu/~p_erdos/1971-20.pdf#page=3).
-The preceding lower-bound line prints a different dimension. We do not
+The preceding lower-bound line prints a different point count. We do not
 rely on that line or claim an erratum. The planar question remains separate.
 
 Challenge imports Mathlib and leaves the two selected statements as goals.
