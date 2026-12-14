@@ -33,6 +33,14 @@ The target is the first conjectural display on printed page 248 of
 The preceding lower-bound line prints a different point count. We do not
 rely on that line or claim an erratum. The planar question remains separate.
 
+Cinna Davis’s [parallel written account](https://github.com/1337isnot1337/solved-conjectures/blob/febd5dbf0bf18e458ef4bc6325478e9316073ca8/results/erdos-purdy-simplex-volumes/README.md)
+gives both leading terms for simplices with no prescribed vertex as the
+cases k = 2 and k = 3 of a broader result. The
+[source notes](https://github.com/1337isnot1337/solved-conjectures/blob/febd5dbf0bf18e458ef4bc6325478e9316073ca8/results/erdos-purdy-simplex-volumes/REVIEW.md)
+credit Codex with developing the argument for Davis and also refer to this
+repository. We developed the two Lean proofs independently and make no
+claim of priority.
+
 Challenge imports Mathlib and leaves the two selected statements as goals.
 Solution imports the proofs independently. Build them with
 `lake build Challenge Solution` and use `comparator.json` for comparison.

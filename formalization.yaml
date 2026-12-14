@@ -15,10 +15,19 @@ project:
 classification:
   arxiv: [math.CO, math.MG]
 sources:
-  - title: "The two leading terms for common triangle area and tetrahedron volume in dimensions six and eight"
-    type: original-proof
-    relationship: other
-    note: "First presentation by this project. No assertion of historical priority."
+  - title: "Erdős–Purdy equal-volume simplices"
+    type: other
+    id: "https://github.com/1337isnot1337/solved-conjectures/blob/febd5dbf0bf18e458ef4bc6325478e9316073ca8/results/erdos-purdy-simplex-volumes/README.md"
+    location: "Results, unpinned leading terms for k = 2 and k = 3"
+    contributors:
+      - name: "Cinna Davis"
+        role: "Parallel written account in the Solved conjectures collection"
+    relationship: independently-proves
+    note: >-
+      The collection credits Codex with developing the argument for Cinna
+      Davis. It includes both results in a broader theorem. We developed
+      the Lean proofs independently and make no priority claim.
+      https://github.com/1337isnot1337/solved-conjectures/blob/febd5dbf0bf18e458ef4bc6325478e9316073ca8/results/erdos-purdy-simplex-volumes/REVIEW.md
   - title: Some extremal problems in geometry
     authors: ["Paul Erdős", "George Purdy"]
     type: paper
